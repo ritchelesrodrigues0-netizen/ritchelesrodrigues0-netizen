@@ -10,7 +10,6 @@
 
 👨‍💻 SOBRE MIM
 
-> SYSTEM ACCESS GRANTED
 > USER: Ritcheles Rodrigues
 > ROLE: ADS Student | Developer in Progress
 > LOCATION: Brazil 🇧🇷
