@@ -27,24 +27,3 @@
 SYSTEM: RIT_DEVELOPMENT
 STATUS: IN_PROGRESS
 
-OBJECTIVES:
-  - Aprimorar HTML
-  - Aprimorar CSS
-  - Dominar JavaScript
-  - Estudar lógica de programação
-  - Desenvolver projetos reais
-  - Construir um portfólio profissional
-  - Conquistar minha primeira oportunidade em TI
-
-MISSION: NEVER_STOP_LEARNING
-
-### Como salvar corretamente
-
-1. Abra o `README.md` no GitHub.
-2. Clique no lápis para editar.
-3. Pressione `Ctrl + A` para apagar tudo.
-4. Copie somente o conteúdo do bloco de código acima.
-5. Cole no editor.
-6. Clique em **Commit changes**.
-
-<badge color="success">Resultado esperado</badge> O banner, as animações e os ícones aparecerão visualmente, em vez de mostrar o código HTML.
